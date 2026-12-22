@@ -1,0 +1,17 @@
+{
+  "name": "browser-session-readers",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read Chrome/Edge/Brave/Opera/Vivaldi Session_* and Tabs_* (SNSS) files and Arc StorableSidebar.json / Arc Data Export.md in plain JavaScript. Zero dependencies, browser and Node.",
+  "main": "index.js",
+  "files": ["index.js", "src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["chrome", "session", "snss", "tabs", "arc", "arc-browser", "StorableSidebar", "restore-tabs", "edge", "brave", "vivaldi", "opera", "parser"],
+  "homepage": "https://browsevo.com",
+  "license": "MIT"
+}
