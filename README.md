@@ -11,17 +11,21 @@ Use it to restore tabs from a crashed or closed Chrome session file, or to get y
 
 ## Install
 
-Not on npm yet. Copy the `src/` folder into your project, or clone this repository and `require` it:
+```
+npm install browser-session-readers
+```
 
 ```js
-const { chromeSession, arc } = require('./browser-session-readers');
+const { chromeSession, arc } = require('browser-session-readers');
 ```
+
+Or copy a single file from `src/`: each one works on its own.
 
 ## Usage in Node
 
 ```js
 const fs = require('fs');
-const { chromeSession, arc } = require('browser-session-readers'); // path to your copy
+const { chromeSession, arc } = require('browser-session-readers');
 
 // Chrome / Edge / Brave / Opera / Vivaldi
 const name = 'Session_13441892335404217';
