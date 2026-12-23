@@ -10,7 +10,9 @@
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "check-sync": "node tools/check-sync.mjs",
+    "prepublishOnly": "npm test && npm run check-sync"
   },
   "engines": {
     "node": ">=18"

@@ -1,8 +1,9 @@
 // Compare src/ with the copies Browsevo ships. Usage: node tools/check-sync.mjs <extension-repo> <site-repo>
 import fs from 'node:fs';
 import path from 'node:path';
-const [ext, site] = process.argv.slice(2);
-if (!ext || !site) { console.error('usage: node tools/check-sync.mjs <extension-repo> <site-repo>'); process.exit(2); }
+// Defaults = the owner's local checkouts, so `npm publish` (prepublishOnly) needs no arguments.
+const [ext = 'D:/Portable progs/Chrome ext/Prax9 - Browsevo', site = 'D:/Projects/browsevo-live'] = process.argv.slice(2);
+for (const dir of [ext, site]) if (!fs.existsSync(dir)) { console.error('missing checkout: ' + dir); process.exit(2); }
 const pairs = [
   ['src/chrome-session-reader.js', path.join(ext, 'src/js/newtab/chrome-session-reader.js')],
   ['src/arc-import-reader.js', path.join(site, 'assets/arc-import-reader.js')],

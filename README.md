@@ -1,5 +1,7 @@
 # browser-session-readers
 
+[![npm](https://img.shields.io/npm/v/browser-session-readers)](https://www.npmjs.com/package/browser-session-readers) [![license](https://img.shields.io/npm/l/browser-session-readers)](LICENSE)
+
 Read Chrome / Edge / Brave / Opera / Vivaldi `Session_*` and `Tabs_*` (SNSS) files and Arc browser `StorableSidebar.json` / `Arc Data Export.md` in plain JavaScript. Zero dependencies, runs in the browser and in Node. Files are parsed in memory and never uploaded.
 
 Use it to restore tabs from a crashed or closed Chrome session file, or to get your Spaces, pinned tabs and folders out of Arc after it shut down.
