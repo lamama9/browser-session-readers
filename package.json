@@ -1,6 +1,6 @@
 {
   "name": "browser-session-readers",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read Chrome/Edge/Brave/Opera/Vivaldi Session_* and Tabs_* (SNSS) files and Arc StorableSidebar.json / Arc Data Export.md in plain JavaScript. Zero dependencies, browser and Node.",
   "main": "index.js",
   "files": [
