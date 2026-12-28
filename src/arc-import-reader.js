@@ -213,6 +213,7 @@
   // ---------- Markdown export ----------
   const LINK_RE = /\[([^\]]*)\]\(\s*<?([^)\s>]+)>?(?:\s+"[^"]*")?\s*\)/;
   function isArcMarkdown(src) {
+    if (/^\s*<!-- Browsevo export -->/.test(String(src || ''))) return false; // Browsevo's own export: Smart Import reads it
     try {
       if (typeof src !== 'string' || !src || src.length > 20 * 1024 * 1024) return false;
       const s = src.replace(/^﻿/, '');
