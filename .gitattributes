@@ -1,0 +1,2 @@
+# src/ files are byte copies of the Browsevo files (LF); autocrlf must not change them, or check-sync blocks npm publish.
+src/*.js text eol=lf
